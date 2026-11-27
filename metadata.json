@@ -1,0 +1,6 @@
+{
+  "name": "ResearchPilot AI",
+  "description": "Multi-Agent AI Research Platform for technical exploration, automated synthesis, and deep literature review",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
